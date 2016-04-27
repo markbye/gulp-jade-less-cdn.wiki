@@ -1,1 +1,1 @@
-**gulp-less-jade-cdn steps**
+[gulp-jade-less-cdn](https://github.com/markbye/gulp-jade-less-cdn/wiki/gulp-jade-less-cdn)
